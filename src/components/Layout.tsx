@@ -1,13 +1,6 @@
 import { useEffect } from "react";
 import { Link, Outlet, useLocation } from "react-router-dom";
-import {
-  copy,
-  instagramUrl,
-  linkedinUrl,
-  servicePath,
-  servicePathDe,
-  xUrl,
-} from "../copy";
+import { copy, instagramUrl, linkedinUrl, xUrl } from "../copy";
 import { imprint, imprintPath, privacy, privacyPath } from "../legal";
 import { pageForPath, reviewPath } from "../seo";
 import { ScrollManager } from "./ScrollManager";
@@ -16,26 +9,16 @@ const navItems = [
   {
     to: "/",
     label: copy.home,
-    short: undefined,
     isActive: (path: string) => path === "/",
-  },
-  {
-    to: servicePath,
-    label: copy.service,
-    short: copy.serviceShort,
-    isActive: (path: string) =>
-      path.startsWith(servicePath) || path.startsWith(servicePathDe),
   },
   {
     to: "/work",
     label: copy.workTitle,
-    short: undefined,
     isActive: (path: string) => path.startsWith("/work"),
   },
   {
     to: "/about",
     label: copy.about,
-    short: undefined,
     isActive: (path: string) => path.startsWith("/about"),
   },
 ];
@@ -60,7 +43,7 @@ export function Layout() {
         <header className="relative z-20 flex h-[72px] shrink-0 items-center justify-between px-6">
           <Link
             to="/"
-            className="text-[17px] font-medium tracking-[-0.02em] md:absolute md:right-full md:top-0 md:flex md:h-full md:w-[var(--page-gutter)] md:items-center md:justify-center md:px-0"
+            className="text-[17px] font-medium tracking-[-0.02em] md:fixed md:left-0 md:top-0 md:z-40 md:flex md:h-[72px] md:w-[var(--page-gutter)] md:items-center md:justify-center md:px-0"
           >
             Chris
           </Link>
@@ -75,7 +58,7 @@ export function Layout() {
           ) : null}
           <Link
             to="/"
-            className="text-[17px] font-medium tracking-[-0.02em] md:absolute md:left-full md:top-0 md:flex md:h-full md:w-[var(--page-gutter)] md:items-center md:justify-center md:px-0"
+            className="text-[17px] font-medium tracking-[-0.02em] md:fixed md:right-0 md:top-0 md:z-40 md:flex md:h-[72px] md:w-[var(--page-gutter)] md:items-center md:justify-center md:px-0"
           >
             Mongang
           </Link>
@@ -101,14 +84,7 @@ export function Layout() {
                         : "text-muted hover:text-ink"
                     }`}
                   >
-                    {item.short ? (
-                      <>
-                        <span className="lg:hidden">{item.short}</span>
-                        <span className="hidden lg:inline">{item.label}</span>
-                      </>
-                    ) : (
-                      item.label
-                    )}
+                    {item.label}
                   </Link>
                 );
               })}
@@ -145,12 +121,6 @@ export function Layout() {
         >
           {isReview ? null : (
             <>
-              <Link
-                to={servicePath}
-                className="text-sm font-medium text-muted hover:text-ink"
-              >
-                {copy.service}
-              </Link>
               <Link
                 to="/about"
                 className="text-sm font-medium text-muted hover:text-ink"

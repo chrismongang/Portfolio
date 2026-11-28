@@ -5,8 +5,7 @@ import {
   aboutPage,
   copy,
   facts,
-  servicePage,
-  servicePath,
+  whereIWork,
   v2vYoutubeUrl,
 } from "../copy";
 
@@ -201,7 +200,7 @@ export function About() {
               <span className="font-medium text-ink">{facts.label}: </span>
               {facts.text}{" "}
               <Link
-                to={servicePath}
+                to="/"
                 className="underline underline-offset-[3px] hover:text-ink"
               >
                 {aboutPage.serviceLink}
@@ -212,11 +211,11 @@ export function About() {
         </div>
       </section>
 
-      <Section title={servicePage.where.title} wide>
+      <Section title={whereIWork.title} wide>
         <p className="mx-auto max-w-xl text-pretty text-center text-[16px] leading-relaxed md:text-[17px]">
-          {servicePage.where.text}
+          {whereIWork.text}
         </p>
-        <Globe labels={servicePage.where.globe} lang="en" listPlaces />
+        <Globe labels={whereIWork.globe} lang="en" listPlaces />
       </Section>
 
       <Section wide>

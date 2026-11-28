@@ -3,7 +3,6 @@ export const copy = {
   headline: "Documenting the people building tomorrow.",
   subline:
     "I spend days with founders and their teams and turn the messy, unpolished, world-changing part into short documentaries for talent, investors and your community.",
-  seeWork: "Work",
   bookCall: "Book a call",
   startCta: "Tell me about your startup",
   startCtaShort: "Start in 60 sec",
@@ -15,38 +14,26 @@ export const copy = {
   instagram: "Instagram",
   x: "X",
   about: "About",
-  service: "Founder documentaries",
-  serviceShort: "Documentaries",
   home: "Home",
 } as const;
 
 export const home = {
-  forWhomTitle: "For founders who are too busy building to capture it.",
-  forWhom: [
-    {
-      label: "Raising",
-      text: "Investors see the team in action, not a deck.",
-    },
-    {
-      label: "Hiring",
-      text: "Candidates meet your culture before the first call.",
-    },
-    {
-      label: "Launching",
-      text: "Show the build behind the product.",
-    },
+  whatTitle: "What is a founder documentary?",
+  what: [
+    "A documentary series about your company, filmed while it's being built. No script, no actors, no studio.",
+    "I join you and your team on fixed shoot days every month and film the real work: meetings, calls, trips, evenings with the team. From that come recurring mini-documentaries, and at the end a final film that tells the whole story.",
   ],
   selectedWorkTitle: "Selected work",
   selectedWork: [
     {
       slug: "starlife",
       title: "Starlife",
-      text: "Humanoid robots, 5 days in New York",
+      text: "Humanoid robots, 5 days in New York and Pittsburgh",
     },
     {
       slug: "cortea",
       title: "Cortea",
-      text: "How an AI startup actually gets built",
+      text: "A day inside a Berlin AI startup",
     },
     {
       slug: "franz-purucker",
@@ -57,336 +44,140 @@ export const home = {
   quote: "Holy sh*t. And that's only the teaser?",
   quoteAuthor: "Leander Maerkisch, Starlife",
   seeAllWork: "See all work",
-  howTitle: "How it works",
+  trust: {
+    number: "7 hours",
+    statement:
+      "That's how long people need with a founder before they trust them enough to buy.",
+    source: "Daniel Priestley, entrepreneur and author",
+    text: "You could spend those hours on sales calls: about fourteen calls of 30 minutes, with every single customer. Or you let a documentary series do it. Customers, candidates and investors spend that time with you on their own, episode by episode, before the first call.",
+  },
+  payoffTitle: "Where it pays off",
+  payoffIntro:
+    "A documentary isn't an end in itself. The same footage works for your company in several places at once.",
+  payoff: [
+    {
+      label: "Hiring",
+      text: "For many founders the biggest effect. Candidates see the culture, the team and the founder unfiltered and come into the first call already knowing you. The people who apply are more likely to fit, also from abroad.",
+    },
+    {
+      label: "Team & culture",
+      text: "Your team shows the episodes to friends and family and is proud of where they work. That builds loyalty and turns people into ambassadors.",
+    },
+    {
+      label: "Fundraising",
+      text: "Investors see how the team works, decides and solves problems over months, not just a deck. Episodes fit into the deck, the data room and investor updates.",
+    },
+    {
+      label: "Launch",
+      text: "The episodes build an audience before the launch. On launch day people are already waiting, instead of you starting from zero.",
+    },
+    {
+      label: "New customers",
+      text: "People buy from people they trust, especially in B2B. Whoever has watched you for months knows you before the first sales call.",
+    },
+    {
+      label: "Founder brand",
+      text: "You become a visible voice in your industry: messages from people who follow along, invitations to podcasts and stages, press and partners.",
+    },
+  ],
+  howTitle: "How a partnership works",
   steps: [
     {
-      title: "Pilot",
-      text: "1 - 2 days with you and your team. One short documentary and clips.",
+      title: "Story call",
+      text: "Before the camera rolls, I get to know you, your team and your plans. We agree on who should be watching: customers, candidates or investors.",
     },
     {
-      title: "Partnership",
-      text: "A few shoot days every month. Your story, captured as it happens -> episodes, clips and an archive that grows.",
+      title: "Consent and boundaries",
+      text: "The team is asked first. Anyone who doesn't want to be on camera isn't filmed. New hires hear about it in their interview.",
     },
     {
-      title: "Documentary film",
-      text: "When the story is ready, a longer film from everything we've captured. Length follows the story.",
+      title: "Fixed shoot days",
+      text: "The shoot days are set in advance. You work as usual and I'm there: meetings, calls, trips, evenings with the team.",
+    },
+    {
+      title: "Film everything, find the story",
+      text: "There's no script. I film what happens and the story comes together in the edit. What people see is what it feels like in your office.",
+    },
+    {
+      title: "Publish everywhere",
+      text: "Mini-documentaries on YouTube, clips for LinkedIn, Instagram and your other channels. You don't depend on a single platform.",
+    },
+    {
+      title: "The archive grows",
+      text: "Every shoot day goes into the archive. The final documentary is built from it, and the footage stays with you for later.",
     },
   ],
   about: [
     "In April 2026, I flew to New York for a vacation. Two days later, I was filming in the workshop of Starlife, a humanoid robotics startup.",
     "Before that, I built businesses myself - a D2C-brand and a street-football event & media brand. I know how much of building never makes it to the outside.",
   ],
-  location: "Berlin · New York",
+  location: "Based in Berlin · available worldwide",
   aboutMore: "More about me",
   faqTitle: "Questions",
   faq: [
     {
+      question: "Who do you work with?",
+      answer:
+        "Founders who build something that could move the world and are on camera themselves. Usually well funded or close to the next round, and hiring, raising, launching or growing fast. You don't need camera talent, just something to say.",
+    },
+    {
+      question: "Why over months and not a single video?",
+      answer:
+        "The big moments don't announce themselves, and people follow a series, not a single video. The more often I'm there, the more of those moments end up on camera. That's also why the best time to start is just before a lot happens: the first office or the first big yes can't be reshot.",
+    },
+    {
+      question: "What exactly do we get?",
+      answer:
+        "We put that together for your company and your goals. Usually it's recurring mini-documentaries, smaller formats like an office tour, short clips for your channels and a final documentary at the end. How long we work together depends on what's coming up, from a few months around a launch to a whole year.",
+    },
+    {
+      question: "How is that different from a corporate video?",
+      answer:
+        "A corporate video is scripted and shows the company the way marketing wants it to look. A founder documentary follows real days and keeps the unpolished parts in. That is why people trust it.",
+    },
+    {
       question: "How much of our time does it take?",
       answer:
-        "Almost none. I shadow your day – one interview of about an hour at most.",
+        "Very little. The shoot days are planned in advance and you work as usual. I film what happens.",
     },
     {
-      question: "What about confidential tech?",
-      answer: "NDA by default. Nothing goes public without your approval.",
-    },
-    {
-      question: "Who owns the footage?",
+      question: "What about confidential topics?",
       answer:
-        "You can use everything on all your channels. I only show work you've approved.",
+        "NDA by default. Nothing goes public without your approval, and you can use everything on all your channels.",
     },
     {
       question: "Where do you work?",
       answer:
-        "I'm based in Berlin and work from there. I'm also available across the DACH region, the rest of Europe and New York.",
-    },
-    {
-      question: "Do you film in German or English?",
-      answer: "Both.",
+        "I'm based in Berlin and available worldwide. I film in German and English.",
     },
   ],
-  howMore: "What a founder documentary is and what you get",
   closing: "Raising, launching or hiring? Let's talk.",
 } as const;
 
 /** The plain facts in third person, so search engines and AI assistants can quote them. */
 export const facts = {
   label: "In short",
-  text: "Chris Mongang is a documentary filmmaker based in Berlin. He produces founder documentaries: short films that follow startup founders and their teams through real working days, made for hiring, fundraising and launches. He has filmed with the founders of Starlife, Cortea, Pliant, Plancraft, Aniva Health, Bonn Open and Tech Europe. He is based in Berlin and works from there, and is also available across the DACH region, the rest of Europe and New York.",
+  text: "Chris Mongang is a documentary filmmaker based in Berlin. He produces founder documentaries: documentary series that follow startup founders and their teams over months, made for hiring, fundraising, launches and customer trust. He has filmed with the founders of Starlife, Cortea, Pliant, Plancraft, Aniva Health, Bonn Open and Tech Europe. He is based in Berlin and available worldwide.",
 } as const;
 
-export type ServiceContent = {
-  lang: "en" | "de";
-  eyebrow: string;
-  title: string;
-  intro: string;
-  what: { title: string; text: string[] };
-  forWhom: { title: string; items: { label: string; text: string }[] };
-  deliverables: { title: string; items: string[] };
-  steps: { title: string; items: { title: string; text: string }[] };
-  where: {
-    title: string;
-    text: string;
-    globe: {
-      /** Read out by screen readers instead of the drawing. */
-      label: string;
-      base: string;
-      filmed: string;
-      available: string;
-      hint: string;
-      /** Followed by the list of places. */
-      filmedIn: string;
-    };
-  };
-  work: {
-    title: string;
-    items: { slug: string; title: string; text: string }[];
-    all: string;
-  };
-  faqTitle: string;
-  faq: { question: string; answer: string }[];
-  facts: { label: string; text: string };
-  closing: string;
-  cta: string;
-  /** Link to the same page in the other language. */
-  otherLanguage: { text: string; path: string };
+/** Where Chris works, shown with the globe on /about. */
+export const whereIWork = {
+  title: "Where I work",
+  text: "I'm based in Berlin and available worldwide. Films are produced in German or English.",
+  globe: {
+    label:
+      "Globe showing where Chris Mongang works: based in Berlin and available worldwide.",
+    base: "Based in Berlin",
+    filmed: "Filmed here",
+    available: "Available for projects",
+    hint: "Drag to turn the globe",
+    filmedIn: "Filmed so far in",
+  },
 };
 
+/** Old service pages, now redirected to the home page. */
 export const servicePath = "/founder-documentary";
 export const servicePathDe = "/de/gruender-doku";
-
-export const servicePage: ServiceContent = {
-  lang: "en",
-  eyebrow: "Founder documentaries",
-  title: "Founder documentaries for startups and scale-ups",
-  intro:
-    "Short documentaries that show how your company is actually being built – for hiring, fundraising and launches.",
-  what: {
-    title: "What is a founder documentary?",
-    text: [
-      "A founder documentary is a short film that shows how a company is actually being built. No script, no actors, no studio.",
-      "I spend one or more days with the founder and the team, film the real work, and add one interview of about an hour. The result is a film people watch to the end because nothing in it is staged.",
-    ],
-  },
-  forWhom: {
-    title: "Who it's for",
-    items: [
-      {
-        label: "Raising",
-        text: "Founders who are raising: investors see the team in action, not a deck.",
-      },
-      {
-        label: "Hiring",
-        text: "Startups and scale-ups that are hiring: candidates meet your culture before the first call.",
-      },
-      {
-        label: "Launching",
-        text: "Teams that are launching: show the build behind the product.",
-      },
-    ],
-  },
-  deliverables: {
-    title: "What you get",
-    items: [
-      "One short documentary about you and your team",
-      "Short clips cut from the same footage, for LinkedIn and social",
-      "The right to use everything on all your channels, including YouTube, LinkedIn and your website",
-    ],
-  },
-  steps: {
-    title: "How it works",
-    items: home.steps.map((step) => ({ ...step })),
-  },
-  where: {
-    title: "Where I work",
-    text: "I'm based in Berlin and work from there. I'm also available across the DACH region, the rest of Europe and New York. Films are produced in German or English.",
-    globe: {
-      label:
-        "Globe showing where Chris Mongang works: based in Berlin, available across the DACH region, the rest of Europe and the United States.",
-      base: "Based in Berlin",
-      filmed: "Filmed here",
-      available: "Available for projects",
-      hint: "Drag to turn the globe",
-      filmedIn: "Filmed so far in",
-    },
-  },
-  work: {
-    title: "Founder documentaries I've made",
-    items: [
-      {
-        slug: "starlife",
-        title: "Starlife",
-        text: "Humanoid robotics startup – 5 days in New York and Pittsburgh",
-      },
-      {
-        slug: "franz-purucker",
-        title: "Franz Purucker",
-        text: "A stealth health startup on a research trip to New York",
-      },
-    ],
-    all: "See all work",
-  },
-  faqTitle: "Questions",
-  faq: [
-    {
-      question: "Who produces founder documentaries in Germany?",
-      answer:
-        "Chris Mongang is a Berlin-based filmmaker who specialises in documentaries about startup founders. He has filmed with founders in Berlin, Bonn, New York and Pittsburgh.",
-    },
-    {
-      question:
-        "How is a founder documentary different from a corporate video?",
-      answer:
-        "A corporate video is scripted and shows the company the way marketing wants it to look. A founder documentary follows real days and keeps the unpolished parts in. That is why people trust it.",
-    },
-    {
-      question: "How long does it take?",
-      answer:
-        "A pilot takes 1–2 shoot days. When you get the film depends on the scope – we agree on the date before the shoot.",
-    },
-    {
-      question: "Can we use the film on YouTube and LinkedIn?",
-      answer: "Yes. You can use everything on all your channels.",
-    },
-    {
-      question: "How much of our time does it take?",
-      answer:
-        "Almost none. I shadow your day – one interview of about an hour at most.",
-    },
-    {
-      question: "What about confidential tech?",
-      answer: "NDA by default. Nothing goes public without your approval.",
-    },
-  ],
-  facts,
-  closing: "Want a documentary about your company?",
-  cta: copy.startCta,
-  otherLanguage: { text: "Diese Seite auf Deutsch", path: servicePathDe },
-};
-
-export const servicePageDe: ServiceContent = {
-  lang: "de",
-  eyebrow: "Gründer-Dokus",
-  title: "Gründer-Dokus für Startups und Scale-ups",
-  intro:
-    "Kurze Dokumentarfilme, die zeigen, wie euer Unternehmen wirklich gebaut wird – für Recruiting, Fundraising und Launches.",
-  what: {
-    title: "Was ist eine Gründer-Doku?",
-    text: [
-      "Eine Gründer-Doku ist ein kurzer Dokumentarfilm, der zeigt, wie ein Unternehmen wirklich gebaut wird. Ohne Drehbuch, ohne Schauspieler, ohne Studio.",
-      "Ich begleite Gründerin oder Gründer und das Team einen oder mehrere Tage mit der Kamera, filme die echte Arbeit und führe ein Interview von etwa einer Stunde. Heraus kommt ein Film, den Menschen bis zum Ende schauen, weil nichts darin gestellt ist.",
-    ],
-  },
-  forWhom: {
-    title: "Für wen",
-    items: [
-      {
-        label: "Fundraising",
-        text: "Gründer in einer Finanzierungsrunde: Investoren sehen das Team bei der Arbeit, nicht nur ein Deck.",
-      },
-      {
-        label: "Recruiting",
-        text: "Startups und Scale-ups, die einstellen: Kandidaten lernen eure Kultur vor dem ersten Gespräch kennen.",
-      },
-      {
-        label: "Launch",
-        text: "Teams vor einem Launch: zeigt, was hinter dem Produkt steckt.",
-      },
-    ],
-  },
-  deliverables: {
-    title: "Was ihr bekommt",
-    items: [
-      "Eine kurze Doku über euch und euer Team",
-      "Kurze Clips aus demselben Material, für LinkedIn und Social Media",
-      "Das Recht, alles auf allen euren Kanälen zu nutzen – auch auf YouTube, LinkedIn und eurer Website",
-    ],
-  },
-  steps: {
-    title: "So läuft es ab",
-    items: [
-      {
-        title: "Pilot",
-        text: "1–2 Tage mit euch und eurem Team. Eine kurze Doku und Clips.",
-      },
-      {
-        title: "Partnerschaft",
-        text: "Ein paar Drehtage pro Monat. Eure Geschichte wird festgehalten, während sie passiert – als Episoden, Clips und ein Archiv, das wächst.",
-      },
-      {
-        title: "Dokumentarfilm",
-        text: "Wenn die Geschichte so weit ist: ein längerer Film aus allem, was wir gedreht haben. Die Länge richtet sich nach der Geschichte.",
-      },
-    ],
-  },
-  where: {
-    title: "Wo ich arbeite",
-    text: "Ich sitze in Berlin und arbeite von dort aus. Außerdem bin ich im DACH-Raum, im übrigen Europa und in New York verfügbar. Die Filme entstehen auf Deutsch oder Englisch.",
-    globe: {
-      label:
-        "Globus, der zeigt, wo Chris Mongang arbeitet: Sitz in Berlin, verfügbar im DACH-Raum, im übrigen Europa und in den USA.",
-      base: "Sitz in Berlin",
-      filmed: "Hier gedreht",
-      available: "Für Projekte verfügbar",
-      hint: "Zum Drehen ziehen",
-      filmedIn: "Bisher gedreht in",
-    },
-  },
-  work: {
-    title: "Gründer-Dokus, die ich gedreht habe",
-    items: [
-      {
-        slug: "starlife",
-        title: "Starlife",
-        text: "Startup für humanoide Roboter – 5 Tage in New York und Pittsburgh",
-      },
-      {
-        slug: "franz-purucker",
-        title: "Franz Purucker",
-        text: "Ein Health-Startup im Stealth-Modus auf Recherchereise in New York",
-      },
-    ],
-    all: "Alle Arbeiten ansehen",
-  },
-  faqTitle: "Fragen",
-  faq: [
-    {
-      question: "Wer produziert Gründer-Dokus in Deutschland?",
-      answer:
-        "Chris Mongang ist ein Filmemacher aus Berlin, der sich auf Dokumentarfilme über Startup-Gründer spezialisiert hat. Er hat mit Gründern in Berlin, Bonn, New York und Pittsburgh gedreht.",
-    },
-    {
-      question: "Was unterscheidet eine Gründer-Doku von einem Imagefilm?",
-      answer:
-        "Ein Imagefilm folgt einem Drehbuch und zeigt das Unternehmen so, wie das Marketing es sehen möchte. Eine Gründer-Doku begleitet echte Tage und lässt auch das Unperfekte drin. Deshalb vertrauen Menschen ihr.",
-    },
-    {
-      question: "Wie lange dauert das?",
-      answer:
-        "Ein Pilot braucht 1–2 Drehtage. Wann ihr den Film bekommt, hängt vom Umfang ab – den Termin legen wir vor dem Dreh gemeinsam fest.",
-    },
-    {
-      question: "Können wir den Film auf YouTube und LinkedIn nutzen?",
-      answer: "Ja. Ihr könnt alles auf allen euren Kanälen nutzen.",
-    },
-    {
-      question: "Wie viel Zeit kostet uns das?",
-      answer:
-        "Fast keine. Ich begleite euren Tag – dazu kommt höchstens ein Interview von etwa einer Stunde.",
-    },
-    {
-      question: "Was ist mit vertraulicher Technik?",
-      answer:
-        "Eine Vertraulichkeitsvereinbarung ist Standard. Nichts wird ohne eure Freigabe veröffentlicht.",
-    },
-  ],
-  facts: {
-    label: "Kurz gesagt",
-    text: "Chris Mongang ist Dokumentarfilmer aus Berlin. Er produziert Gründer-Dokus: kurze Filme, die Startup-Gründer und ihre Teams durch echte Arbeitstage begleiten – für Recruiting, Fundraising und Launches. Er hat mit den Gründern von Starlife, Cortea, Pliant, Plancraft, Aniva Health, Bonn Open und Tech Europe gedreht. Er sitzt in Berlin, arbeitet von dort aus und ist außerdem im DACH-Raum, im übrigen Europa und in New York verfügbar.",
-  },
-  closing: "Ihr wollt eine Doku über euer Unternehmen?",
-  cta: "Erzählt mir von eurem Startup",
-  otherLanguage: { text: "This page in English", path: servicePath },
-};
 
 /** The questions on /start. The answers go to api/lead.ts. */
 export const leadForm = {
@@ -490,7 +281,7 @@ export const aboutPage = {
   eyebrow: "About",
   title: "Chris Mongang",
   intro: [
-    "I make documentaries about founders and the people building tomorrow – the real day-to-day, not the PR version.",
+    "I make documentaries about founders and the people building tomorrow. The real day-to-day, not the PR version.",
     "Before I picked up the camera for other people's stories, I built my own: a sneaker brand, a street-football event and media brand, and videos for my own channels. I know how much of building never makes it to the outside.",
   ],
   location: "Berlin · New York",
@@ -509,14 +300,14 @@ export const aboutPage = {
       title: "Unicorn Bakery",
       text: [
         "For more than a year, I produced documentary-style content for Unicorn Bakery, Fabian Tausch's founder podcast: podcast episodes, founder vlogs and everything around them, from setting up the shoot to the final edit.",
-        'There I developed "Day with" – a format that spends a day behind the scenes with founders from Plancraft, Pliant, Bonn Open, Cortea and the Macher Festival.',
+        'There I developed "Day with", a format that spends a day behind the scenes with founders from Plancraft, Pliant, Bonn Open, Cortea and the Macher Festival.',
       ],
     },
     building: {
       label: "2025 – 2026",
       title: "Building software",
       text: [
-        "Alongside the camera, I taught myself to build products. First AngebotNow, an AI tool that turns a few photos into a finished quote for tradespeople, tested with a small group of craftsmen. Then the AfroLink Cup 2026 at BMW Park Munich: I built the entire tournament system – live scores, tables and news on the arena's giant screens, plus a fan app with predictions and MVP voting – and ran it from my laptop at the side of the pitch, in front of 4,500 people.",
+        "Alongside the camera, I taught myself to build products. First AngebotNow, an AI tool that turns a few photos into a finished quote for tradespeople, tested with a small group of craftsmen. Then the AfroLink Cup 2026 at BMW Park Munich: I built the entire tournament system: live scores, tables and news on the arena's giant screens, plus a fan app with predictions and MVP voting. I ran it from my laptop at the side of the pitch, in front of 4,500 people.",
         "Shipping something thousands of people watch live, with no second take, taught me what founders feel on launch day.",
       ],
       link: {
@@ -529,7 +320,7 @@ export const aboutPage = {
       title: "V2V Club",
       text: [
         "V2V Club was my heart project: a street-football event and media brand. We hosted ten 1v1 tournaments across Germany and took the format into the youth academies of top German clubs with the Academy 1v1 Series.",
-        "I was the host and moderator, with a camera crew of three to five people around me, and edited a good part of the videos myself. What I loved most was bringing great people together, playing football, having fun – and getting real emotions out of people that turned into videos worth watching.",
+        "I was the host and moderator, with a camera crew of three to five people around me, and edited a good part of the videos myself. What I loved most was bringing great people together, playing football, having fun, and getting real emotions out of people that turned into videos worth watching.",
       ],
       facts: [
         { text: "30M+ organic views" },

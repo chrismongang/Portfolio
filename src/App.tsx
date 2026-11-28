@@ -1,21 +1,15 @@
 import { Analytics } from "@vercel/analytics/react";
-import { BrowserRouter, Route, Routes } from "react-router-dom";
+import { BrowserRouter, Navigate, Route, Routes } from "react-router-dom";
 import { Layout } from "./components/Layout";
 import { About } from "./pages/About";
 import { CaseStudy } from "./pages/CaseStudy";
 import { Contact } from "./pages/Contact";
-import {
-  servicePage,
-  servicePageDe,
-  servicePath,
-  servicePathDe,
-} from "./copy";
+import { servicePath, servicePathDe } from "./copy";
 import { imprint, imprintPath, privacy, privacyPath } from "./legal";
 import { Home } from "./pages/Home";
 import { Legal } from "./pages/Legal";
 import { NotFound } from "./pages/NotFound";
 import { Review } from "./pages/Review";
-import { Service } from "./pages/Service";
 import { Start } from "./pages/Start";
 import { Work } from "./pages/Work";
 
@@ -32,11 +26,11 @@ export function AppRoutes() {
         <Route path="/start" element={<Start />} />
         <Route
           path={servicePath}
-          element={<Service content={servicePage} />}
+          element={<Navigate to="/" replace />}
         />
         <Route
           path={servicePathDe}
-          element={<Service content={servicePageDe} />}
+          element={<Navigate to="/" replace />}
         />
         <Route path={imprintPath} element={<Legal content={imprint} />} />
         <Route path={privacyPath} element={<Legal content={privacy} />} />

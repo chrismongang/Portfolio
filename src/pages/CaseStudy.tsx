@@ -2,7 +2,7 @@ import type { ReactNode } from "react";
 import { Link, Navigate, useParams } from "react-router-dom";
 import { MuxEmbed } from "../components/MuxEmbed";
 import { YouTubeEmbed } from "../components/YouTubeEmbed";
-import { caseStudyCopy, copy, servicePath } from "../copy";
+import { caseStudyCopy, copy } from "../copy";
 import { projects } from "../data/projects";
 
 const unicornBakeryName = "Unicorn Bakery";
@@ -143,7 +143,7 @@ export function CaseStudy() {
             “{caseStudy.quote.text}”
           </blockquote>
           <figcaption className="mt-3 text-[14px] text-muted">
-            — {caseStudy.quote.author}
+            {caseStudy.quote.author}
           </figcaption>
         </figure>
       ) : null}
@@ -159,7 +159,7 @@ export function CaseStudy() {
           {copy.startCta}
         </Link>
         <Link
-          to={servicePath}
+          to="/"
           className="mt-8 text-[15px] font-medium hover:underline"
         >
           {caseStudyCopy.more} →
