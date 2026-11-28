@@ -1,5 +1,9 @@
 {
   "cleanUrls": true,
+  "redirects": [
+    { "source": "/founder-documentary", "destination": "/", "permanent": true },
+    { "source": "/de/gruender-doku", "destination": "/", "permanent": true }
+  ],
   "rewrites": [
     {
       "source": "/review/:slug",

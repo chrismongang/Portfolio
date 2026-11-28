@@ -13,7 +13,7 @@ import type {
   Polygon,
 } from "geojson";
 import { useEffect, useRef } from "react";
-import type { ServiceContent } from "../copy";
+import type { whereIWork } from "../copy";
 import {
   availableCountries,
   availableCountryNames,
@@ -98,7 +98,7 @@ export function Globe({
   lang,
   listPlaces = false,
 }: {
-  labels: ServiceContent["where"]["globe"];
+  labels: typeof whereIWork.globe;
   lang: "en" | "de";
   /** Also names every place in a sentence below the globe. */
   listPlaces?: boolean;

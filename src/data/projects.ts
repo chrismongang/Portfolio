@@ -53,12 +53,12 @@ export const projects: Project[] = [
       slug: "tech-europe-hackathon",
       muxPlaybackId: "NxtM1yBrfoc01x7n4NdaL00VSZ9i2dnBEGjko4ZU2K2bo",
       company:
-        "Vitor and Elia built [SCP](https://scp.dev/) at the Tech Europe Hackathon – a message layer that lets coding agents across tools like Claude Code and Codex talk to each other.",
+        "Vitor and Elia built [SCP](https://scp.dev/) at the Tech Europe Hackathon: a message layer that lets coding agents across tools like Claude Code and Codex talk to each other.",
       moment:
         "One hackathon: an idea, a few hours to build it and a pitch in front of the judges. Whether they won is revealed in the documentary.",
       whatWeDid:
         "I followed Vitor and Elia through the hackathon, from the first idea to the final pitch, to tell their story up close.",
-      delivered: "Teaser – the full documentary is in post-production",
+      delivered: "Teaser. The full documentary is in post-production.",
     },
   },
   {
@@ -78,9 +78,9 @@ export const projects: Project[] = [
       durationSeconds: 2423,
       location: "Ferropolis",
       company:
-        "[Macher Festival](https://www.macherfestival.io/), a hands-on festival where thousands of young people build vehicles, learn crafts and try out ideas – led by managing director Daniel Michailidis.",
+        "[Macher Festival](https://www.macherfestival.io/), a hands-on festival where thousands of young people build vehicles, learn crafts and try out ideas, led by managing director Daniel Michailidis.",
       moment:
-        "Festival days – when months of planning have to work in real time.",
+        "Festival days, when months of planning have to work in real time.",
       whatWeDid:
         "I followed Daniel for Unicorn Bakery’s “Day with” format: what it really takes behind the scenes to run the festival.",
       delivered: "“Day with” episode for Unicorn Bakery",
@@ -130,7 +130,7 @@ export const projects: Project[] = [
       moment:
         "Tournament week. Instead of taking time off after the exit, André went straight into the next big project.",
       whatWeDid:
-        "A “Day with” for Unicorn Bakery, with interviews with Dominic Thiem, Mona Neubaur and Romy Kölzer – on life after a career, and what entrepreneurship and elite sport have in common.",
+        "A “Day with” for Unicorn Bakery, with interviews with Dominic Thiem, Mona Neubaur and Romy Kölzer, on life after a career, and what entrepreneurship and elite sport have in common.",
       delivered: "“Day with” episode for Unicorn Bakery",
     },
   },
@@ -151,11 +151,11 @@ export const projects: Project[] = [
       durationSeconds: 1902,
       location: "Berlin",
       company:
-        "Tech Europe, a conference for the people bringing AI into real-world use – technical, with the ones working at the cutting edge.",
+        "Tech Europe, a conference for the people bringing AI into real-world use. Technical, with the ones working at the cutting edge.",
       moment:
         "The 24 hours before the doors open. Built from zero: speakers, partners, audience, venue and marketing.",
       whatWeDid:
-        "I followed Bela and the team before and during the conference – what it really looks like to put on an event of this size.",
+        "I followed Bela and the team before and during the conference: what it really looks like to put on an event of this size.",
       delivered: "Event documentary",
     },
   },
@@ -181,7 +181,7 @@ export const projects: Project[] = [
       moment:
         "First deployments in clinics, conversations with investors and an event in Pittsburgh.",
       whatWeDid:
-        "5 days in New York and Pittsburgh: in the office, in the workshop with co-founder and CTO [Satrajit Chatterjee](https://www.linkedin.com/in/satrajit-chatterjee/), in the clinics where the robots are deployed, and with investors [Mike Mahlkow](https://www.linkedin.com/in/mikemahlkow/) and [Paige Craig](https://www.linkedin.com/in/paigecraig/). It started as a vacation: [Fabian Tausch](https://www.linkedin.com/in/fabian-tausch/) connected me with Mike, who called a few founders the same day. Leander was the first to reply – we started filming the next morning.",
+        "5 days in New York and Pittsburgh: in the office, in the workshop with co-founder and CTO [Satrajit Chatterjee](https://www.linkedin.com/in/satrajit-chatterjee/), in the clinics where the robots are deployed, and with investors [Mike Mahlkow](https://www.linkedin.com/in/mikemahlkow/) and [Paige Craig](https://www.linkedin.com/in/paigecraig/). It started as a vacation: [Fabian Tausch](https://www.linkedin.com/in/fabian-tausch/) connected me with Mike, who called a few founders the same day. Leander was the first to reply. We started filming the next morning.",
       quote: {
         text: "Holy sh*t! And that's only the teaser? Where's the Oscar?",
         author: "Leander Maerkisch, Co-Founder & CEO, Starlife",
@@ -230,9 +230,9 @@ export const projects: Project[] = [
       published: "2026-09-30",
       durationSeconds: 1279,
       company:
-        "[Cortea](https://www.cortea.ai/) builds AI agents for audits – used by firms like Forvis Mazars and KPMG.",
+        "[Cortea](https://www.cortea.ai/) builds AI agents for audits, used by firms like Forvis Mazars and KPMG.",
       moment:
-        "The day-to-day of building an AI startup – the film stays with the two founders.",
+        "The day-to-day of building an AI startup. The film stays with the two founders.",
       whatWeDid:
         "A “Day with” for Unicorn Bakery: a look behind the scenes at how this AI startup actually gets built.",
       delivered: "“Day with” episode for Unicorn Bakery",

@@ -6,12 +6,7 @@ import {
   leadForm,
   linkedinUrl,
   notFound,
-  servicePage,
-  servicePageDe,
-  servicePath,
-  servicePathDe,
   xUrl,
-  type ServiceContent,
 } from "./copy.ts";
 import { imprint, imprintPath, privacy, privacyPath } from "./legal.ts";
 import { projects } from "./data/projects.ts";
@@ -126,7 +121,7 @@ const caseStudyPages: PageMeta[] = projects.flatMap((project) => {
             person,
             {
               "@type": "VideoObject",
-              name: `${project.company} – documentary with ${names}`,
+              name: `${project.company}: documentary with ${names}`,
               description,
               thumbnailUrl: image,
               uploadDate: caseStudy.published,
@@ -143,53 +138,34 @@ const caseStudyPages: PageMeta[] = projects.flatMap((project) => {
 
   return {
     path: `/work/${caseStudy.slug}`,
-    title: `${project.company} – Documentary with ${names}${place} · ${siteName}`,
+    title: `${project.company}: Documentary with ${names}${place} · ${siteName}`,
     description,
     image,
     jsonLd: video,
   };
 });
 
-const serviceAlternates = [
-  { lang: "en", path: servicePath },
-  { lang: "de", path: servicePathDe },
-  { lang: "x-default", path: servicePath },
-];
-
-function serviceJsonLd(
+function serviceNode(
   path: string,
-  content: ServiceContent,
+  description: string,
   name: string,
   lang: "en" | "de",
 ) {
-  const url = `${siteUrl}${path}`;
+  const url = `${siteUrl}${path === "/" ? "" : path}`;
   return {
-    "@context": "https://schema.org",
-    "@graph": [
-      person,
-      {
-        "@type": "Service",
-        "@id": `${url}#service`,
-        name,
-        serviceType: "Documentary film production",
-        description: `${content.what.text[0]} ${content.intro}`,
-        url,
-        inLanguage: lang,
-        provider: { "@id": personId },
-        audience: {
-          "@type": "BusinessAudience",
-          audienceType: "Startup founders, startups and scale-ups",
-        },
-        areaServed: [
-          { "@type": "Country", name: "Germany" },
-          { "@type": "Country", name: "Austria" },
-          { "@type": "Country", name: "Switzerland" },
-          { "@type": "Place", name: "Europe" },
-          { "@type": "City", name: "New York" },
-        ],
-      },
-      faqJsonLd(url, content.faq, lang),
-    ],
+    "@type": "Service",
+    "@id": `${url}#service`,
+    name,
+    serviceType: "Documentary film production",
+    description,
+    url,
+    inLanguage: lang,
+    provider: { "@id": personId },
+    audience: {
+      "@type": "BusinessAudience",
+      audienceType: "Startup founders, startups and scale-ups",
+    },
+    areaServed: { "@type": "Place", name: "Worldwide" },
   };
 }
 
@@ -213,8 +189,8 @@ const notFoundPage: PageMeta = {
 export const pages: PageMeta[] = [
   {
     path: "/",
-    title: `${siteName} · Founder Documentary Filmmaker, Berlin`,
-    description: `${siteName} makes short documentaries with founders and their teams – for talent, investors and community. Based in Berlin, available across DACH, Europe and New York.`,
+    title: `${siteName} · Founder Documentaries for Startups, Berlin`,
+    description: `${siteName} makes founder documentaries: documentary series that follow founders and their teams over months, for hiring, fundraising, launches and customer trust. Based in Berlin, available worldwide.`,
     image: defaultImage,
     jsonLd: {
       "@context": "https://schema.org",
@@ -227,36 +203,15 @@ export const pages: PageMeta[] = [
           name: siteName,
           publisher: { "@id": personId },
         },
+        serviceNode(
+          "/",
+          `${home.what[0]} ${home.what[1]}`,
+          "Founder documentary production",
+          "en",
+        ),
         faqJsonLd(siteUrl, home.faq),
       ],
     },
-  },
-  {
-    path: servicePath,
-    title: `Founder Documentary Production for Startups · ${siteName}`,
-    description: `Founder documentaries for startups and scale-ups in Germany and Europe. ${siteName} films founders and their teams for hiring, fundraising and launches. Based in Berlin.`,
-    image: defaultImage,
-    alternates: serviceAlternates,
-    jsonLd: serviceJsonLd(
-      servicePath,
-      servicePage,
-      "Founder documentary production",
-      "en",
-    ),
-  },
-  {
-    path: servicePathDe,
-    lang: "de",
-    title: `Gründer-Doku & Startup-Dokumentation · ${siteName}`,
-    description: `Gründer-Dokus für Startups und Scale-ups in Deutschland, Österreich und der Schweiz. ${siteName} begleitet Gründer und ihre Teams mit der Kamera – für Recruiting, Fundraising und Launches.`,
-    image: defaultImage,
-    alternates: serviceAlternates,
-    jsonLd: serviceJsonLd(
-      servicePathDe,
-      servicePageDe,
-      "Gründer-Doku: Dokumentarfilm-Produktion für Startups",
-      "de",
-    ),
   },
   {
     path: "/work",
@@ -356,8 +311,7 @@ export function llmsTxt() {
 
 ## Pages
 
-- [Founder documentaries](${siteUrl}${servicePath}): What a founder documentary is, who it is for, what you get and how it works
-- [Gründer-Dokus](${siteUrl}${servicePathDe}): The same page in German
+- [Home](${siteUrl}): What a founder documentary is, who it is for, what you get and how a partnership works
 - [Work](${siteUrl}/work): All documentaries and founder stories
 - [About](${siteUrl}/about): Chris Mongang's background and earlier projects
 - [Start](${siteUrl}/start): Tell Chris about your startup in five quick questions
