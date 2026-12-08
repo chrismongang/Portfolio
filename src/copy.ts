@@ -31,9 +31,9 @@ export const home = {
       text: "Humanoid robots, 5 days in New York and Pittsburgh",
     },
     {
-      slug: "cortea",
-      title: "Cortea",
-      text: "A day inside a Berlin AI startup",
+      slug: "dealspec",
+      title: "dealspec",
+      text: "Two former M&A advisors bringing AI into M&A, in Berlin and Hamburg",
     },
     {
       slug: "franz-purucker",
@@ -41,8 +41,16 @@ export const home = {
       text: "A stealth health startup on a research trip to New York",
     },
   ],
-  quote: "Holy sh*t. And that's only the teaser?",
-  quoteAuthor: "Leander Maerkisch, Starlife",
+  quotes: [
+    {
+      text: "Holy sh*t. And that's only the teaser?",
+      author: "Leander Maerkisch, Starlife",
+    },
+    {
+      text: "Of course I could buy a camera and film all of it myself. But I have other things to do. What a real entrepreneur has to learn is delegation.",
+      author: "Christopher Mezler, dealspec",
+    },
+  ],
   seeAllWork: "See all work",
   trust: {
     number: "7 hours",
