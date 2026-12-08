@@ -7,9 +7,10 @@ import { projects, type Project } from "../data/projects";
 function portfolioRank(project: Project) {
   if (project.caseStudy?.slug === "starlife") return 0;
   if (project.caseStudy?.slug === "franz-purucker") return 1;
-  if (project.caseStudy?.slug === "bonn-open") return 2;
-  if (project.caseStudy) return 3;
-  return 4;
+  if (project.caseStudy?.slug === "dealspec") return 2;
+  if (project.caseStudy?.slug === "bonn-open") return 3;
+  if (project.caseStudy) return 4;
+  return 5;
 }
 
 const orderedProjects = [...projects].sort((a, b) => {

@@ -112,9 +112,23 @@ const caseStudyPages: PageMeta[] = projects.flatMap((project) => {
     caseStudy.ogImage ??
     `https://image.mux.com/${project.playbackId}/thumbnail.jpg?time=1&width=1200&height=630&fit_mode=smartcrop`;
 
+  // Where the film plays: YouTube, or a Mux stream on the page itself.
+  const source = caseStudy.youtubeId
+    ? {
+        embedUrl: `https://www.youtube-nocookie.com/embed/${caseStudy.youtubeId}`,
+        url: `https://www.youtube.com/watch?v=${caseStudy.youtubeId}`,
+      }
+    : caseStudy.muxPlaybackId
+      ? {
+          contentUrl: `https://stream.mux.com/${caseStudy.muxPlaybackId}.m3u8`,
+          embedUrl: `https://player.mux.com/${caseStudy.muxPlaybackId}`,
+          url: `${siteUrl}/work/${caseStudy.slug}`,
+        }
+      : undefined;
+
   // Only published films: search engines need the publishing date.
   const video =
-    caseStudy.youtubeId && caseStudy.published
+    source && caseStudy.published
       ? {
           "@context": "https://schema.org",
           "@graph": [
@@ -128,8 +142,7 @@ const caseStudyPages: PageMeta[] = projects.flatMap((project) => {
               ...(caseStudy.durationSeconds
                 ? { duration: isoDuration(caseStudy.durationSeconds) }
                 : {}),
-              embedUrl: `https://www.youtube-nocookie.com/embed/${caseStudy.youtubeId}`,
-              url: `https://www.youtube.com/watch?v=${caseStudy.youtubeId}`,
+              ...source,
               creator: { "@id": personId },
             },
           ],
