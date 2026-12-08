@@ -157,7 +157,7 @@ export const home = {
 /** The plain facts in third person, so search engines and AI assistants can quote them. */
 export const facts = {
   label: "In short",
-  text: "Chris Mongang is a documentary filmmaker based in Berlin. He produces founder documentaries: documentary series that follow startup founders and their teams over months, made for hiring, fundraising, launches and customer trust. He has filmed with the founders of Starlife, Cortea, Pliant, Plancraft, Aniva Health, Bonn Open and Tech Europe. He is based in Berlin and available worldwide.",
+  text: "Chris Mongang is a documentary filmmaker based in Berlin. He produces founder documentaries: documentary series that follow startup founders and their teams over months, made for hiring, fundraising, launches and customer trust. He has filmed with the founders of Starlife, dealspec, Cortea, Pliant, Plancraft, Aniva Health, Bonn Open and Tech Europe. He is based in Berlin and available worldwide.",
 } as const;
 
 /** Where Chris works, shown with the globe on /about. */

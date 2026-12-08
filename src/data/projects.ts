@@ -211,6 +211,41 @@ export const projects: Project[] = [
     },
   },
   {
+    id: "dealspec",
+    company: "dealspec",
+    playbackId: "P6ff6TU3TPDA8qKi402xF6gMiyq00r00S6QmJBuSqJQl2g",
+    people: [
+      {
+        name: "Christopher Mezler",
+        linkedin: "https://www.linkedin.com/in/christophermezler",
+      },
+      {
+        name: "Vincent Favro",
+        linkedin: "https://www.linkedin.com/in/vincentfavro",
+      },
+    ],
+    caseStudy: {
+      slug: "dealspec",
+      description:
+        "Founder documentary with Christopher Mezler and Vincent Favro of dealspec, the Berlin startup building an AI operating system for M&A advisors, private equity and search funds. Filmed in Berlin and Hamburg.",
+      muxPlaybackId: "u8EmV01jDV12Vv01AH6fbQyIHSUDtZmy00qrn5YVEELoF8",
+      published: "2026-12-08",
+      durationSeconds: 58,
+      location: "Berlin & Hamburg",
+      company:
+        "[dealspec](https://www.dealspec.de/) is building an operating system for M&A advisors, private equity and search funds: software and service in one, from deal sourcing to the data room. Founded in Berlin in 2025 by Christopher Mezler and Vincent Favro, both former M&A advisors.",
+      moment:
+        "Two young founders bringing AI into one of the most traditional, relationship-driven industries there is. Client kick-offs, the hunt for a new office and a trip to Hamburg that almost didn’t happen.",
+      whatWeDid:
+        "Three shoot days in Berlin and Hamburg, from Christopher’s morning routine to client calls, walks through Mitte and late-night conversations about the M&A industry. Vincent summed up why the two of them are the right founders for it: “You can look up online how a deal process works. But you have to know what goes on in an office tower at 3 a.m. when the deadline is at 7.”",
+      delivered: "Teaser. The pilot episode is in post-production.",
+      quote: {
+        text: "Of course I could buy a camera and film all of it myself. But I have other things to do. What a real entrepreneur has to learn is delegation.",
+        author: "Christopher Mezler, Co-Founder, dealspec",
+      },
+    },
+  },
+  {
     id: "cortea",
     company: "Cortea",
     playbackId: "eA5yK02AUpelEXBa9ZIQt58qahaa01j5cDl6UqvFX93a8",
