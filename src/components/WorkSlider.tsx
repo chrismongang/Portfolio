@@ -7,9 +7,10 @@ type Slide = {
   title: string;
   text: string;
   playbackId: string;
+  quote?: { text: string; author: string };
 };
 
-/** Shows one film at a time. Arrows on all screens, swiping on touch screens. */
+/** Shows one film at a time, with that film's quote below. Arrows on all screens, swiping on touch screens. */
 export function WorkSlider({ slides }: { slides: Slide[] }) {
   const trackRef = useRef<HTMLUListElement>(null);
   const [active, setActive] = useState(0);
@@ -90,6 +91,22 @@ export function WorkSlider({ slides }: { slides: Slide[] }) {
           </button>
         </div>
       </div>
+
+      {current.quote && (
+        // Fixed minimum height so the page below doesn't jump when the quote changes.
+        <figure
+          key={current.slug}
+          className="mx-auto mt-20 flex min-h-[11rem] max-w-3xl animate-[fade-in_400ms_ease-out] flex-col items-center text-center"
+          aria-live="polite"
+        >
+          <blockquote className="text-balance text-[22px] font-medium leading-[1.25] tracking-[-0.03em] md:text-[28px]">
+            “{current.quote.text}”
+          </blockquote>
+          <figcaption className="mt-3 text-[14px] text-muted">
+            {current.quote.author}
+          </figcaption>
+        </figure>
+      )}
     </div>
   );
 }

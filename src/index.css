@@ -141,3 +141,15 @@ mux-player.film {
     inset 0 0 0 1px rgba(255, 255, 255, 0.4),
     0 2px 10px rgba(150, 215, 225, 0.45);
 }
+
+/* Quote under the home page film slider: fades in when the film changes. */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

@@ -29,26 +29,28 @@ export const home = {
       slug: "starlife",
       title: "Starlife",
       text: "Humanoid robots, 5 days in New York and Pittsburgh",
+      quote: {
+        text: "Holy sh*t. And that's only the teaser?",
+        author: "Leander Maerkisch, Starlife",
+      },
     },
     {
       slug: "dealspec",
       title: "dealspec",
       text: "Two former M&A advisors bringing AI into M&A, in Berlin and Hamburg",
+      quote: {
+        text: "Of course I could buy a camera and film all of it myself. But I have other things to do. What a real entrepreneur has to learn is delegation.",
+        author: "Christopher Mezler, dealspec",
+      },
     },
     {
       slug: "franz-purucker",
       title: "Franz Purucker",
-      text: "A stealth health startup on a research trip to New York",
-    },
-  ],
-  quotes: [
-    {
-      text: "Holy sh*t. And that's only the teaser?",
-      author: "Leander Maerkisch, Starlife",
-    },
-    {
-      text: "Of course I could buy a camera and film all of it myself. But I have other things to do. What a real entrepreneur has to learn is delegation.",
-      author: "Christopher Mezler, dealspec",
+      text: "Protocol Health in New York, months before the launch",
+      quote: {
+        text: "It was wild days in New York City. Thank you for the content. Let's get this in front of some more eyes.",
+        author: "Franz Purucker, Protocol Health",
+      },
     },
   ],
   seeAllWork: "See all work",

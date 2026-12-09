@@ -87,20 +87,9 @@ export function Home() {
             title: item.title,
             text: item.text,
             playbackId: item.project.playbackId,
+            quote: item.quote,
           }))}
         />
-        <div className="mx-auto mt-20 max-w-3xl space-y-14">
-          {home.quotes.map((quote) => (
-            <figure key={quote.author} className="text-center">
-              <blockquote className="text-balance text-[22px] font-medium leading-[1.25] tracking-[-0.03em] md:text-[28px]">
-                “{quote.text}”
-              </blockquote>
-              <figcaption className="mt-3 text-[14px] text-muted">
-                {quote.author}
-              </figcaption>
-            </figure>
-          ))}
-        </div>
         <div className="mt-14 text-center">
           <Link to="/work" className="text-[15px] font-medium hover:underline">
             {home.seeAllWork} →

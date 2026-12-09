@@ -190,7 +190,7 @@ export const projects: Project[] = [
   },
   {
     id: "protocol-health",
-    company: "Stealth",
+    company: "Protocol Health",
     playbackId: "mRq37hzdjogE6JWCdfczgOSbhbh44Q6t02axEtvU4sm4",
     people: [
       {
@@ -200,14 +200,20 @@ export const projects: Project[] = [
     ],
     caseStudy: {
       slug: "franz-purucker",
+      description:
+        "Founder documentary with Franz Purucker of Protocol Health, filmed in New York in the early days, months before the launch.",
       muxPlaybackId: "9sl5Da1rsXOI7QiH00nZhCVZtkWGoM5tBHYfxXev8wyY",
       location: "New York",
       company:
-        "A stealth startup building a tool that helps people change their habits and live healthier lives. Franz even got certified as a personal trainer to understand his customers better.",
+        "[Protocol Health](https://www.protocolhealth.com/) coaches founders, investors and executives to build habits they can sustain: a human coach for training, nutrition and recovery, backed by AI, wearables and medical diagnostics. Franz even got certified as a personal trainer to understand his customers better.",
       moment:
-        "A research trip to New York - the early phase, before the product goes public.",
+        "A research trip to New York in June 2026: the early days, months before Protocol Health came out of stealth.",
       whatWeDid:
-        "I followed Franz closely in New York and asked him a lot of questions along the way. I also interviewed investors and people who know him: [Jubin Gorji](https://www.linkedin.com/in/jubingorji/), [Mike Mahlkow](https://www.linkedin.com/in/mikemahlkow/), [Maxime Kantenwein](https://www.linkedin.com/in/maximekantenwein/) and [Greg Alba](https://www.linkedin.com/in/greg-pz/). The goal: capture as many authentic moments of this phase as possible.",
+        "I followed Franz closely in New York and asked him a lot of questions along the way. I also interviewed investors and people who know him: [Jubin Gorji](https://www.linkedin.com/in/jubingorji/), [Mike Mahlkow](https://www.linkedin.com/in/mikemahlkow/), [Maxime Kantenwein](https://www.linkedin.com/in/maximekantenwein/) and [Greg Pala](https://www.linkedin.com/in/greg-pz/). The goal: capture as many authentic moments of this phase as possible.",
+      quote: {
+        text: "It was wild days in New York City. Thank you for the content. Let's get this in front of some more eyes.",
+        author: "Franz Purucker, Founder, Protocol Health",
+      },
     },
   },
   {
