@@ -70,20 +70,12 @@ export const home = {
       text: "For many founders the biggest effect. Candidates see the culture, the team and the founder unfiltered and come into the first call already knowing you. The people who apply are more likely to fit, also from abroad.",
     },
     {
-      label: "Team & culture",
-      text: "Your team shows the episodes to friends and family and is proud of where they work. That builds loyalty and turns people into ambassadors.",
-    },
-    {
       label: "Fundraising",
       text: "Investors see how the team works, decides and solves problems over months, not just a deck. Episodes fit into the deck, the data room and investor updates.",
     },
     {
       label: "Launch",
-      text: "The episodes build an audience before the launch. On launch day people are already waiting, instead of you starting from zero.",
-    },
-    {
-      label: "New customers",
-      text: "People buy from people they trust, especially in B2B. Whoever has watched you for months knows you before the first sales call.",
+      text: "The episodes build an audience before the launch. On launch day people are already waiting, instead of you starting from zero. And whoever has watched you for months knows you before the first sales call.",
     },
     {
       label: "Founder brand",
@@ -95,10 +87,6 @@ export const home = {
     {
       title: "Story call",
       text: "Before the camera rolls, I get to know you, your team and your plans. We agree on who should be watching: customers, candidates or investors.",
-    },
-    {
-      title: "Consent and boundaries",
-      text: "The team is asked first. Anyone who doesn't want to be on camera isn't filmed. New hires hear about it in their interview.",
     },
     {
       title: "Fixed shoot days",

@@ -36,8 +36,9 @@ export function WorkSlider({ slides }: { slides: Slide[] }) {
   const current = slides[active];
 
   return (
-    // Same width as the film on the case study pages.
-    <div className="mx-auto max-w-[58rem]">
+    // At most as wide as the film on the case study pages, and narrow enough on
+    // shorter screens that film, title and quote fit on one screen together.
+    <div className="mx-auto w-full max-w-[min(50rem,calc((100svh-30rem)*16/9))] min-w-[min(100%,20rem)]">
       <ul
         ref={trackRef}
         className="flex snap-x snap-mandatory overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -96,7 +97,7 @@ export function WorkSlider({ slides }: { slides: Slide[] }) {
         // Fixed minimum height so the page below doesn't jump when the quote changes.
         <figure
           key={current.slug}
-          className="mx-auto mt-20 flex min-h-[11rem] max-w-3xl animate-[fade-in_400ms_ease-out] flex-col items-center text-center"
+          className="mx-auto mt-10 flex min-h-[8rem] max-w-3xl animate-[fade-in_400ms_ease-out] flex-col items-center text-center"
           aria-live="polite"
         >
           <blockquote className="text-balance text-[22px] font-medium leading-[1.25] tracking-[-0.03em] md:text-[28px]">
