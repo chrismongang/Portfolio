@@ -38,7 +38,7 @@ export function WorkSlider({ slides }: { slides: Slide[] }) {
   return (
     // At most as wide as the film on the case study pages, and narrow enough on
     // shorter screens that film, title and quote fit on one screen together.
-    <div className="mx-auto w-full max-w-[min(58rem,calc((100svh-26rem)*16/9))] min-w-[min(100%,20rem)]">
+    <div className="mx-auto w-full max-w-[min(50rem,calc((100svh-30rem)*16/9))] min-w-[min(100%,20rem)]">
       <ul
         ref={trackRef}
         className="flex snap-x snap-mandatory overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
