@@ -38,7 +38,7 @@ export const home = {
     {
       slug: "franz-purucker",
       title: "Franz Purucker",
-      text: "A stealth health startup on a research trip to New York",
+      text: "Protocol Health in New York, months before the launch",
     },
   ],
   quotes: [
