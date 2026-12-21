@@ -5,7 +5,6 @@ import { copy } from "../copy";
 import { projects, type Project } from "../data/projects";
 
 function portfolioRank(project: Project) {
-  if (project.caseStudy?.slug === "delvo") return -1;
   if (project.caseStudy?.slug === "starlife") return 0;
   if (project.caseStudy?.slug === "franz-purucker") return 1;
   if (project.caseStudy?.slug === "dealspec") return 2;

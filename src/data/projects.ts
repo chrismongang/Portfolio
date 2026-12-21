@@ -36,33 +36,6 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    id: "delvo",
-    company: "Delvo",
-    playbackId: "aUtbIY4w4LcYNBECrcMKWs7OI6cLoagvep5wR79dPgs",
-    people: [
-      {
-        name: "Erik Oberländer",
-        linkedin: "https://www.linkedin.com/in/erikoberlaender",
-      },
-    ],
-    caseStudy: {
-      slug: "delvo",
-      description:
-        "Founder documentary with Erik Oberländer, Darius Dresp and Jonas Keutel of Delvo, the Berlin startup building AI for strategic procurement that prepares every supplier negotiation. Filmed in Berlin, with their investor Felix Plapperer of BOOOM.",
-      muxPlaybackId: "aUtbIY4w4LcYNBECrcMKWs7OI6cLoagvep5wR79dPgs",
-      published: "2026-12-16",
-      durationSeconds: 65,
-      location: "Berlin",
-      company:
-        "[Delvo](https://www.delvo.ai/) builds procurement superintelligence: AI that takes strategic procurement teams from category strategy to signed deal. It analyses spend, suppliers and markets, turns the insights into category strategies and prepares every supplier negotiation with the company’s own data. The team decides, Delvo does the groundwork. Founded in Berlin by [Erik Oberländer](https://www.linkedin.com/in/erikoberlaender) (CEO), [Darius Dresp](https://www.linkedin.com/in/dariusdresp) (CPO) and [Jonas Keutel](https://www.linkedin.com/in/jonaskeutel) (CTO), and backed by [BOOOM](https://booom.vc/) among others.",
-      moment:
-        "Three founders who have lived strategic procurement themselves, now rebuilding how industrial companies negotiate with their suppliers. A young team in a market where every negotiation counts, closing difficult enterprise sales at a pace that surprised even their investor.",
-      whatWeDid:
-        "Four shoot days in Berlin with the founders and the team: the office, workshops with customers and students, the hiring of new team members and a conversation with their investor [Felix Plapperer](https://www.linkedin.com/in/felixplapperer), General Partner at BOOOM. He sums up why he backed them: “Delvo is the company that started in that point where everybody else wants to be in now.”",
-      delivered: "Teaser. The pilot documentary is in post-production.",
-    },
-  },
-  {
     id: "tech-europe-hackathon",
     company: "Tech Europe Hackathon",
     playbackId: "NxtM1yBrfoc01x7n4NdaL00VSZ9i2dnBEGjko4ZU2K2bo",
